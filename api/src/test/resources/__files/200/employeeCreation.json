@@ -1,0 +1,11 @@
+{
+  "data": {
+    "id": "b144e698-4534-432a-9254-497aaca87703",
+    "employee_name": "Papaj",
+    "employee_salary": 2137,
+    "employee_age": 22,
+    "employee_title": "Professional Computer Toucher",
+    "employee_email": "holdlamis@company.com"
+  },
+  "status": "Successfully processed request."
+}

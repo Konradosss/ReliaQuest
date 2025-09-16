@@ -1,0 +1,11 @@
+{
+  "data": {
+    "id": "2e910593-68b2-4b5d-9632-b532c7dd1bc8",
+    "employee_name": "Brooks Boyer",
+    "employee_salary": 80524,
+    "employee_age": 69,
+    "employee_title": "Future IT Specialist",
+    "employee_email": "fixsan@company.com"
+  },
+  "status": "Successfully processed request."
+}
